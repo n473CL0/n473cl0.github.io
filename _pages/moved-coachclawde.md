@@ -1,5 +1,5 @@
 ---
 permalink: /coachclawde/
-redirect_to: https://n40tech.github.io/coachclawde/
+redirect_to: https://coachclawde.almostprint.com/
 sitemap: false
 ---
